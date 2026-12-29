@@ -1,0 +1,21 @@
+{
+  "name": "pacs-record-handover",
+  "version": "1.0.0",
+  "description": "PACS Record Handover Management System Desktop App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "in.pacs.recordhandover",
+    "productName": "PACS Record Handover",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
